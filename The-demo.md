@@ -28,7 +28,7 @@ Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/flui
 
 Note: can take a little time to load, please wait
 
-This demo is showing how to use `fluidRenderer.addVertexBuffer()` to render the famous Dude as a list of particles and to make the particles fall apart using a simple simulation (NOT a fluid simulation!).
+This demo is showing how to use `fluidRenderer.addVertexBuffer()` to render the famous Dude as a list of particles and to make the particles fall apart using a simple simulation (NOT a fluid simulation!). Click on the **Start** button to make the particles fall apart.
 
 The particles are generated thanks to the `PointsCloudSystem` class, which is also able to generate vertex colors, so the **Generate diffuse texture** is enabled by default in this demo.
 
