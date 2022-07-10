@@ -26,6 +26,8 @@ With the generated diffuse texture being:
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoParticleCustomShape.ts
 
+Note: can take a little time to load, please wait
+
 This demo is showing how to use `fluidRenderer.addVertexBuffer()` to render the famous Dude as a list of particles and to make the particles fall apart using a simple simulation (NOT a fluid simulation!).
 
 The particles are generated thanks to the `PointsCloudSystem` class, which is also able to generate vertex colors, so the **Generate diffuse texture** is enabled by default in this demo.
@@ -41,6 +43,8 @@ Frame near the end of the demo:
 # Precomputed particles - rendering only
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoPrecomputeRendering.ts
+
+Note: can take a little time to load, please wait
 
 This demo displays a precomputed animation of around 80000 particles. The precomputed particle positions are coming from https://github.com/ttnghia/RealTimeFluidRendering/releases/tag/Datasets (**SphereDropGround** dataset).
 
@@ -96,6 +100,8 @@ Nothing really new in this demo except it is using a cut hollow sphere (both for
 # Mesh SDF
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoMeshSDF.ts
+
+Note: can take a little time to load, please wait
 
 This one demonstrates the use of a custom mesh as a collision object (both meshes can be moved by dragging with the mouse).
 
