@@ -68,6 +68,8 @@ The wall and the sphere can be dragged with the mouse. You can also rotate the b
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoHeightMap.ts
 
+Note: the terrain can take a little time to load, please wait
+
 This demo demonstrates using a height map as a collision object, in addition to the wall and sphere of the previous demo (you can only drag the wall in this demo, as the sphere is moved automatically).
 
 ![image](https://user-images.githubusercontent.com/4152247/178148879-128d519b-245a-4b61-9eef-15bbabe99920.png)
@@ -90,6 +92,8 @@ The 0.03 / 0.04 values in the names are the particle sizes used to generate the 
 # Glass
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoGlass.ts
+
+Note: can take a little time to load, please wait
 
 Nothing really new in this demo except it is using a cut hollow sphere (both for rendering and collision) for the top tip of the glass (you can move the glass by dragging the top tip).
 
