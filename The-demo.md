@@ -105,7 +105,7 @@ Nothing really new in this demo except it is using a cut hollow sphere (both for
 
 Source code: https://github.com/Popov72/FluidRendering/blob/main/src/scenes/fluidSimulationDemoMeshSDF.ts
 
-Note: can take a little time to load, please wait
+Note: can take a long time to load, please wait
 
 This one demonstrates the use of a custom mesh as a collision object (both meshes can be moved by dragging with the mouse).
 
