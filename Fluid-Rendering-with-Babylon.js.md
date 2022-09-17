@@ -40,7 +40,7 @@ Note that for performance sake, the bilateral filtering is done by applying firs
 
 The shader used to implement the bilateral filtering is [bilateralBlur.fragment.glsl](https://github.com/Popov72/FluidRendering/blob/main/src/assets/shaders/bilateralBlur.fragment.glsl).
 
-Reference [2](#ref2) helped me a lot setuping correctly this shader (notably for adapting the kernel size to the particle project size).
+Reference [2](#ref2) helped me a lot setuping correctly this shader (notably for adapting the kernel size to the particle projected size).
 
 ## Basic Rendering
 
